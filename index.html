@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f4">
+  <title>Faizify — Store dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="Faizify home"><span class="brand-mark">f</span><span>faizify</span></a>
+      <div class="store-switcher"><div class="store-avatar">F</div><div class="store-name"><strong>Faizify Demo Store</strong><small>Free plan</small></div><span class="chevrons">⌃<br>⌄</span></div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#overview"><span class="nav-icon">▦</span>Overview</a>
+        <a class="nav-link" href="#products"><span class="nav-icon">◇</span>Products <span class="nav-count" id="productCount">4</span></a>
+        <a class="nav-link" href="#orders"><span class="nav-icon">▤</span>Orders <span class="nav-count">3</span></a>
+        <a class="nav-link" href="#storefront"><span class="nav-icon">◩</span>Online store</a>
+        <a class="nav-link" href="#apps"><span class="nav-icon">⊞</span>Apps & integrations</a>
+      </nav>
+      <div class="nav-label tools-label">TOOLS</div>
+      <nav class="main-nav" aria-label="Tools">
+        <a class="nav-link" href="#marketing"><span class="nav-icon">↗</span>Marketing</a>
+        <a class="nav-link" href="#analytics"><span class="nav-icon">▥</span>Analytics</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><div class="help-icon">✳</div><strong>Need a hand?</strong><p>Get your store ready to sell.</p><a href="#checklist">View setup guide <span>→</span></a></div><button class="profile"><span class="profile-avatar">D</span><span><strong>Danish</strong><small>Store owner</small></span><span class="profile-dots">···</span></button></div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar"><button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation">☰</button><div class="breadcrumb">Workspace <span>/</span> <strong>Overview</strong></div><div class="top-actions"><button class="icon-button" aria-label="Help">?</button><button class="icon-button notification" aria-label="Notifications">♧<i></i></button><span class="top-avatar">D</span></div></header>
+      <div class="page-wrap">
+        <section class="welcome-row"><div><div class="eyebrow"><span class="live-dot"></span> YOUR BUSINESS, YOUR WAY</div><h1>Good morning, Danish <span class="wave">✳</span></h1><p class="welcome-copy">Here’s what’s happening with your store today.</p></div><div class="header-buttons"><button class="button button-light" id="viewStore">↗ <span>View store</span></button><button class="button button-dark" id="addProductTop">＋ <span>Add product</span></button></div></section>
+
+        <section class="setup-banner" id="checklist"><div class="setup-sparkle">✳</div><div class="setup-text"><div class="setup-kicker">YOUR STORE IS TAKING SHAPE</div><h2>You’re one step closer to your first sale.</h2><p>Finish setting up your store so customers can start shopping.</p><div class="progress-line"><span style="width:42%"></span></div><small>2 of 5 steps complete</small></div><div class="setup-art" aria-hidden="true"><div class="art-sun"></div><div class="art-box box-one"></div><div class="art-box box-two"></div><div class="art-plant">♧</div><div class="art-shelf"></div></div><a class="banner-link" href="#checklist" aria-label="Continue setup">→</a></section>
+
+        <section class="stats-grid" aria-label="Store statistics"><article class="stat-card"><div class="stat-top"><span>Total sales</span><span class="stat-icon sales-icon">↗</span></div><div class="stat-value">$1,284<span class="decimal">.00</span></div><div class="stat-foot"><span class="trend">↗ 12.8%</span><span>compared to last month</span></div><div class="sparkline green-spark"><svg viewBox="0 0 120 34" preserveAspectRatio="none"><path d="M0 27 C12 26 12 18 24 22 S38 28 49 17 S64 23 73 13 S91 19 99 10 S111 15 120 3"/></svg></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Orders</span><span class="stat-icon order-icon">▤</span></div><div class="stat-value">32</div><div class="stat-foot"><span class="trend">↗ 8.2%</span><span>compared to last month</span></div><div class="sparkline blue-spark"><svg viewBox="0 0 120 34" preserveAspectRatio="none"><path d="M0 28 C12 28 16 15 25 21 S39 27 46 15 S57 22 70 12 S84 21 91 12 S108 16 120 4"/></svg></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Store visits</span><span class="stat-icon visits-icon">◉</span></div><div class="stat-value">2,410</div><div class="stat-foot"><span class="trend">↗ 18.4%</span><span>compared to last month</span></div><div class="sparkline purple-spark"><svg viewBox="0 0 120 34" preserveAspectRatio="none"><path d="M0 26 C10 20 17 26 26 17 S42 23 52 13 S67 19 77 9 S89 17 99 8 S112 13 120 2"/></svg></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Conversion rate</span><span class="stat-icon rate-icon">％</span></div><div class="stat-value">2.4<span class="decimal">%</span></div><div class="stat-foot"><span class="trend">↗ 0.6%</span><span>compared to last month</span></div><div class="sparkline orange-spark"><svg viewBox="0 0 120 34" preserveAspectRatio="none"><path d="M0 26 C12 28 14 18 27 23 S39 12 50 18 S67 10 76 16 S88 8 98 13 S110 8 120 3"/></svg></div></article></section>
+
+        <div class="content-grid"><section class="panel products-panel" id="products"><div class="panel-heading"><div><h2>Recent products</h2><p>Your products, all in one place.</p></div><button class="text-button" id="viewProducts">View all <span>→</span></button></div><div class="table-wrap"><table><thead><tr><th>PRODUCT</th><th>STATUS</th><th>INVENTORY</th><th>PRICE</th><th></th></tr></thead><tbody id="productRows"></tbody></table></div><button class="add-row" id="addProductBottom">＋ Add a product</button></section>
+
+          <section class="panel checklist-panel"><div class="panel-heading"><div><h2>Getting started</h2><p>Let’s get your store ready to sell.</p></div><span class="check-progress">2/5</span></div><div class="checklist"><div class="check-item completed"><span class="check-circle">✓</span><span><strong>Create your store</strong><small>Your store is ready to go</small></span><span class="item-check">✓</span></div><div class="check-item completed"><span class="check-circle">✓</span><span><strong>Add your first product</strong><small>Looking good!</small></span><span class="item-check">✓</span></div><a class="check-item" href="#storefront"><span class="check-circle"></span><span><strong>Customize your storefront</strong><small>Make it feel like you</small></span><span class="item-arrow">→</span></a><a class="check-item" href="#apps"><span class="check-circle"></span><span><strong>Set up payments</strong><small>Choose how to get paid</small></span><span class="item-arrow">→</span></a><a class="check-item" href="#storefront"><span class="check-circle"></span><span><strong>Choose a store domain</strong><small>Get a home on the web</small></span><span class="item-arrow">→</span></a></div><a class="guide-link" href="#checklist">See all setup steps <span>→</span></a></section></div>
+
+        <section class="bottom-grid"><article class="panel orders-panel" id="orders"><div class="panel-heading"><div><h2>Recent orders</h2><p>Keep track of what’s coming in.</p></div><button class="text-button">All orders <span>→</span></button></div><div class="order-row"><span class="order-id">#FZ-1048</span><span class="order-customer"><span class="customer-avatar peach">AM</span><span><strong>Alex Morgan</strong><small>Today, 10:42 AM</small></span></span><span class="order-status paid">Paid</span><span class="order-total">$86.00</span></div><div class="order-row"><span class="order-id">#FZ-1047</span><span class="order-customer"><span class="customer-avatar lilac">JL</span><span><strong>Jamie Lee</strong><small>Today, 9:18 AM</small></span></span><span class="order-status fulfilled">Fulfilled</span><span class="order-total">$124.50</span></div><div class="order-row"><span class="order-id">#FZ-1046</span><span class="order-customer"><span class="customer-avatar mint">SK</span><span><strong>Sam Kim</strong><small>Yesterday, 4:32 PM</small></span></span><span class="order-status paid">Paid</span><span class="order-total">$48.00</span></div></article>
+          <article class="integration-card" id="apps"><div class="integration-icon">✳</div><div class="integration-label">MAKE IT YOURS</div><h2>Your store.<br>Your connections.</h2><p>Connect Meta, AI tools, and more when you’re ready. Set them up manually with your own accounts.</p><a href="#apps" class="integration-link" id="manageConnections">Explore integrations <span>→</span></a><div class="integration-orbit orbit-one"></div><div class="integration-orbit orbit-two"></div></article></section>
+        <footer class="footer"><span>© 2026 Faizify</span><span>Built for your next big thing <span class="footer-heart">♥</span></span><a href="#apps">Help & support</a></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="productDialog" class="product-dialog"><form method="dialog" id="productForm"><div class="dialog-head"><div><div class="eyebrow">YOUR CATALOG</div><h2>Add a product</h2></div><button type="button" class="close-button" id="closeDialog" aria-label="Close">×</button></div><label>Product name<input name="name" required maxlength="60" placeholder="e.g. Everyday tote bag"></label><div class="form-row"><label>Price (USD)<input name="price" required type="number" min="0.01" step="0.01" placeholder="24.00"></label><label>Inventory<input name="inventory" required type="number" min="0" step="1" placeholder="12"></label></div><label>Category<select name="category"><option>Accessories</option><option>Apparel</option><option>Home & living</option><option>Beauty</option><option>Other</option></select></label><div class="dialog-actions"><button type="button" class="button button-light" id="cancelDialog">Cancel</button><button type="submit" class="button button-dark">Add product</button></div></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
