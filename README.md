@@ -1,21 +1,22 @@
 # Faizify
 
-Faizify is an early-stage, Shopify-inspired storefront and commerce dashboard for independent sellers. This first UI prototype is a responsive, static web app.
+Faizify is a starter e-commerce dashboard and storefront preview for independent sellers.
 
-## Run locally
+## Run the app
 
-Open `index.html` in a modern browser. No build step or API keys are required.
+Open `index.html` in a modern browser, or serve this folder with any static web server. No build step or API keys are needed.
 
-## What works in this prototype
+## Working in this MVP
 
-- Responsive store-owner dashboard
-- Product list with local add/remove actions
-- Product changes saved in the current browser using `localStorage`
-- Setup checklist, sample sales metrics, and sample orders
-- Mobile navigation
+- Add, edit, and delete products with price, category, inventory, and description.
+- Customize store name, description, and display currency.
+- Preview the customer-facing storefront, add items to a cart, and submit a demo order.
+- Track demo orders, local inventory, product counts, and demo order totals.
+- Data persists in the browser's `localStorage` on the same device/browser.
+- Responsive dashboard and storefront for mobile and desktop.
 
-## Integrations and next steps
+## Important limitations
 
-Meta, AI, payments, shipping, plugins, and storefront publishing are **not connected yet**. The integrations panel is a placeholder for a manual setup guide. Without service APIs/OAuth or a backend, Faizify cannot automatically sync external accounts, accept real payments, or host a live customer storefront. Never enter secret keys into this static demo.
+This is a functional **local MVP**, not a hosted multi-user commerce service. Store and order data stay in the current browser and are not backed up or shared between devices. The checkout creates a demo order only: it does not collect payment details, charge customers, arrange shipping, or send confirmations. The storefront preview is not publicly hosted or shareable. Meta, AI, plugins, and payment-provider integrations are not connected.
 
-A production version will need authentication, a database, secure server-side integrations, payment-provider onboarding, and a plugin permission/security model.
+To launch for real customers, Faizify still needs a backend/database, user authentication and store tenancy, hosted storefront URLs, payment-provider onboarding and secure server-side checkout, email/order workflows, and security testing. Never store payment credentials or secret API keys in this browser-only app.
